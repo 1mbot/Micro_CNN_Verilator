@@ -1,4 +1,16 @@
-# Micro-CNN RTL + UVM verification on Verilator
+# Micro-CNN RTL + UVM Verification on Verilator
+
+## Project Background and Attribution
+
+This project is based on an exercise from the **SemiX 2026 Summit**, shared by **Prof. Nitin Sarangdhar**.
+
+The original RTL design and UVM verification environment were provided as part of this exercise. The primary objective of this work was to port the existing project and its verification flow from **Synopsys VCS to Verilator**, using open-source simulation tools and UVM methodologies.
+
+The original RTL design and UVM verification architecture have been retained. The modifications are limited to adapting the build, compilation, simulation, waveform and coverage flows to work with Verilator and the open-source toolchain.
+
+This repository documents the Verilator-based port and execution of the provided Micro-CNN RTL and UVM verification project, rather than an independently developed RTL design or UVM environment.
+
+---
 
 This is a Verilator-oriented port of the Micro-CNN UVM project supplied in the archive. The original RTL and UVM verification architecture are retained; the VCS-only build, waveform and coverage commands are replaced with Verilator equivalents.
 
@@ -125,29 +137,11 @@ make regress
 
 The full regression is intentionally lengthy: a single image takes approximately 137,000 clock cycles, and the MNIST test runs 20 images.
 
-## 6. Waveforms
 
-```bash
-make waves TEST=mc_single_test IMG_IDX=0
-```
-
-This writes `micro_cnn.fst` in the project root. Open it with:
-
-```bash
-gtkwave micro_cnn.fst
-```
-
-## 7. Coverage
-
-After a simulation compiled with `--coverage`:
-
-```bash
-make cov
-```
 
 This uses `verilator_coverage`, not Synopsys URG. Verilator's SystemVerilog functional coverage and assertion support are partial, so inspect any `COVERIGN` or unsupported-construct warnings and do not assume the report is identical to VCS coverage.
 
-## 8. Verification architecture retained
+## 6. Verification architecture retained
 
 - UVM image sequence item and result transaction
 - MNIST, random, sparse, corner, saturation and reset sequences
@@ -158,7 +152,7 @@ This uses `verilator_coverage`, not Synopsys URG. Verilator's SystemVerilog func
 - Functional coverage for class, source, saturation and reset state/layer
 - Interface assertions for `done`, `busy`, result validity, prediction range and driver protocol
 
-## 9. Important porting notes
+## 7. Important porting notes
 
 1. The original Makefile, FSDB/VPD dumping, VCS `-cm` options, `urg`, and VCS random-seed option have been replaced. Do not invoke `vcs`, `simv`, `urg`, `-cm`, `$fsdbDump*`, or `$vcdplus*` in this flow.
 2. UVM is built with `UVM_NO_DPI`, as in the Verilator UVM example. The UVM smoke test may report warnings about DPI-dependent name/regex checks being disabled; those warnings do not by themselves indicate a failed simulation.
