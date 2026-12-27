@@ -1,0 +1,117 @@
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_root.svh(457) @ 0: reporter [UVM/RELNOTES] 
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  This implementation of the UVM Library deviates from the 1800.2-2020
+  standard.  See the DEVIATIONS.md file contained in the release
+  for more details.
+
+----------------------------------------------------------------
+Accellera:1800.2:UVM:2020.3.2
+
+All copyright owners for this kit are listed in NOTICE.txt
+All Rights Reserved Worldwide
+----------------------------------------------------------------
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(207) @ 0: reporter [NO_DPI_USED] We are thinking of removing support for UVM_NO_DPI.  Please try this test without it and evaluate the impact
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(210) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test mc_mnist_test...
+UVM_INFO tb/mc_dataset.sv(53) @ 0: reporter [DATA] loaded 20 MNIST images, labels and reference logits from mem/
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(345) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(314) @ 0: reporter [NO_VISIT_CHECK] Because UVM_REGEX_NO_DPI is defined, no uvm component name constraints will be checked
+UVM_INFO tb/mc_scoreboard.sv(64) @ 0: uvm_test_top.env.sb [MODEL] reference model reproduces ref_logits.mem for all 20 images
+UVM_INFO tb/mc_driver.sv(30) @ 60000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #0
+UVM_INFO tb/mc_scoreboard.sv(132) @ 1375205000: uvm_test_top.env.sb [SB] MNIST #0: pred=7 label=7       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 1375205000: uvm_test_top.env.sb [SB] MNIST #0 PASS  pred=7  logits=[   -8   -8   26   38  -46  -17 -110  107  -18   23 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 1375210000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #1
+UVM_INFO tb/mc_scoreboard.sv(132) @ 2750265000: uvm_test_top.env.sb [SB] MNIST #1: pred=2 label=2       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 2750265000: uvm_test_top.env.sb [SB] MNIST #1 PASS  pred=2  logits=[   20   31   80   12  -61  -44   11  -47    3  -81 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 2750270000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #2
+UVM_INFO tb/mc_scoreboard.sv(132) @ 4125215000: uvm_test_top.env.sb [SB] MNIST #2: pred=1 label=1       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 4125215000: uvm_test_top.env.sb [SB] MNIST #2 PASS  pred=1  logits=[  -22   49   -3  -20    1  -32   -6    5   -9  -26 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 4125220000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #3
+UVM_INFO tb/mc_scoreboard.sv(132) @ 5500175000: uvm_test_top.env.sb [SB] MNIST #3: pred=0 label=0       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 5500175000: uvm_test_top.env.sb [SB] MNIST #3 PASS  pred=0  logits=[   72  -23   11  -28  -34   -1   22  -12  -19   -5 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 5500180000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #4
+UVM_INFO tb/mc_scoreboard.sv(132) @ 6875265000: uvm_test_top.env.sb [SB] MNIST #4: pred=4 label=4       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 6875265000: uvm_test_top.env.sb [SB] MNIST #4 PASS  pred=4  logits=[  -15  -19  -29  -10   67  -31  -13   10  -19   22 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 6875270000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #5
+UVM_INFO tb/mc_scoreboard.sv(132) @ 8250415000: uvm_test_top.env.sb [SB] MNIST #5: pred=1 label=1       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 8250415000: uvm_test_top.env.sb [SB] MNIST #5 PASS  pred=1  logits=[  -19   59  -10  -21   11  -44  -16   15   -6  -21 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 8250420000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #6
+UVM_INFO tb/mc_scoreboard.sv(132) @ 9625465000: uvm_test_top.env.sb [SB] MNIST #6: pred=4 label=4       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 9625465000: uvm_test_top.env.sb [SB] MNIST #6 PASS  pred=4  logits=[  -72    8  -26  -29   59    4  -38    6   14   14 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 9625470000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #7
+UVM_INFO tb/mc_scoreboard.sv(132) @ 11000445000: uvm_test_top.env.sb [SB] MNIST #7: pred=9 label=9       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 11000445000: uvm_test_top.env.sb [SB] MNIST #7 PASS  pred=9  logits=[  -53   -8   -6    2   31    6  -57  -15   -2   60 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 11000450000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #8
+UVM_INFO tb/mc_scoreboard.sv(132) @ 12375595000: uvm_test_top.env.sb [SB] MNIST #8: pred=5 label=5       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 12375595000: uvm_test_top.env.sb [SB] MNIST #8 PASS  pred=5  logits=[  -19  -71  -26  -10  -61   95   39  -15   19   10 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 12375600000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #9
+UVM_INFO tb/mc_scoreboard.sv(132) @ 13750595000: uvm_test_top.env.sb [SB] MNIST #9: pred=9 label=9       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 13750595000: uvm_test_top.env.sb [SB] MNIST #9 PASS  pred=9  logits=[  -19  -34   -8    6   11   -2  -58   36   21   66 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 13750600000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #10
+UVM_INFO tb/mc_scoreboard.sv(132) @ 15125635000: uvm_test_top.env.sb [SB] MNIST #10: pred=0 label=0       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 15125635000: uvm_test_top.env.sb [SB] MNIST #10 PASS  pred=0  logits=[  102  -45    4  -34  -94    2   31  -11    9   12 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 15125640000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #11
+UVM_INFO tb/mc_scoreboard.sv(132) @ 16500615000: uvm_test_top.env.sb [SB] MNIST #11: pred=6 label=6       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 16500615000: uvm_test_top.env.sb [SB] MNIST #11 PASS  pred=6  logits=[   30   -2  -20  -29  -47    6   85  -42   10  -23 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 16500620000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #12
+UVM_INFO tb/mc_scoreboard.sv(132) @ 17875605000: uvm_test_top.env.sb [SB] MNIST #12: pred=9 label=9       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 17875605000: uvm_test_top.env.sb [SB] MNIST #12 PASS  pred=9  logits=[  -31  -41  -21   18   15  -14  -66   21    1   75 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 17875610000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #13
+UVM_INFO tb/mc_scoreboard.sv(132) @ 19250615000: uvm_test_top.env.sb [SB] MNIST #13: pred=0 label=0       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 19250615000: uvm_test_top.env.sb [SB] MNIST #13 PASS  pred=0  logits=[   79  -44  -17  -33  -56   10   16   10    2   25 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 19250620000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #14
+UVM_INFO tb/mc_scoreboard.sv(132) @ 20625725000: uvm_test_top.env.sb [SB] MNIST #14: pred=1 label=1       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 20625725000: uvm_test_top.env.sb [SB] MNIST #14 PASS  pred=1  logits=[  -24   51   -9    0   -7  -19   -8  -18    4  -20 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 20625730000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #15
+UVM_INFO tb/mc_scoreboard.sv(132) @ 22000795000: uvm_test_top.env.sb [SB] MNIST #15: pred=5 label=5       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 22000795000: uvm_test_top.env.sb [SB] MNIST #15 PASS  pred=5  logits=[  -20  -27  -10   40  -82   78  -22    8   -2    6 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 22000800000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #16
+UVM_INFO tb/mc_scoreboard.sv(132) @ 23375865000: uvm_test_top.env.sb [SB] MNIST #16: pred=9 label=9       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 23375865000: uvm_test_top.env.sb [SB] MNIST #16 PASS  pred=9  logits=[  -12  -49  -22    4   -3  -10  -49   44   -4   82 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 23375870000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #17
+UVM_INFO tb/mc_scoreboard.sv(132) @ 24751015000: uvm_test_top.env.sb [SB] MNIST #17: pred=7 label=7       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 24751015000: uvm_test_top.env.sb [SB] MNIST #17 PASS  pred=7  logits=[    0  -10   35   44  -67    1 -108  119  -46   23 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 24751020000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #18
+UVM_INFO tb/mc_scoreboard.sv(132) @ 26126145000: uvm_test_top.env.sb [SB] MNIST #18: pred=3 label=3       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 26126145000: uvm_test_top.env.sb [SB] MNIST #18 PASS  pred=3  logits=[  -18  -32   23   28  -21   16   -1  -57   10    6 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 26126150000: uvm_test_top.env.agt.drv [DRV] classifying mnist image #19
+UVM_INFO tb/mc_scoreboard.sv(132) @ 27501295000: uvm_test_top.env.sb [SB] MNIST #19: pred=4 label=4       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 27501295000: uvm_test_top.env.sb [SB] MNIST #19 PASS  pred=4  logits=[  -48   -8  -20   -8   64  -17  -34   15   -2    9 ]  136709 cycles
+UVM_INFO tb/mc_coverage.sv(58) @ 27502300000: uvm_test_top.env.cov [COV] Overall functional coverage = 35.0%
+UVM_INFO tb/mc_coverage.sv(63) @ 27502300000: uvm_test_top.env.cov [COV] Reset functional coverage = 0.0%
+UVM_INFO tb/mc_scoreboard.sv(176) @ 27502300000: uvm_test_top.env.sb [SB] 
+==== SCOREBOARD: 20 images checked, 20 pass, 0 fail ====
+     MNIST accuracy vs labels: 20/20   (logit mismatches vs ref_logits.mem: 0)
+     latency per image: min 136709, max 136709, avg 136709 cycles
+UVM_INFO tb/mc_tests.sv(56) @ 27502300000: uvm_test_top [TEST] 
+*** TEST PASSED ***
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_report_server.svh(1009) @ 27502300000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   70
+UVM_WARNING :    2
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     2
+[DATA]     1
+[DRV]    20
+[MODEL]     1
+[NO_DPI_TSTNAME]     1
+[NO_DPI_USED]     1
+[NO_VISIT_CHECK]     1
+[RNTST]     1
+[SB]    41
+[TEST]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+- /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh:297: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.054 2026-11-01
+- Verilator: $finish at 28ms; walltime 22.069 s; speed 1.246 ms/s
+- Verilator: cpu 21.875 s on 1 threads; allocated 48 MB

@@ -1,0 +1,64 @@
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_root.svh(457) @ 0: reporter [UVM/RELNOTES] 
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  This implementation of the UVM Library deviates from the 1800.2-2020
+  standard.  See the DEVIATIONS.md file contained in the release
+  for more details.
+
+----------------------------------------------------------------
+Accellera:1800.2:UVM:2020.3.2
+
+All copyright owners for this kit are listed in NOTICE.txt
+All Rights Reserved Worldwide
+----------------------------------------------------------------
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(207) @ 0: reporter [NO_DPI_USED] We are thinking of removing support for UVM_NO_DPI.  Please try this test without it and evaluate the impact
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(210) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test mc_sat_test...
+UVM_INFO tb/mc_dataset.sv(53) @ 0: reporter [DATA] loaded 20 MNIST images, labels and reference logits from mem/
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(345) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(314) @ 0: reporter [NO_VISIT_CHECK] Because UVM_REGEX_NO_DPI is defined, no uvm component name constraints will be checked
+UVM_INFO tb/mc_scoreboard.sv(64) @ 0: uvm_test_top.env.sb [MODEL] reference model reproduces ref_logits.mem for all 20 images
+UVM_INFO tb/mc_driver.sv(30) @ 60000: uvm_test_top.env.agt.drv [DRV] classifying saturating0 image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 1375185000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=7  logits=[   -4   -7   44   40  -66    7 -127  127  -43    8 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 1375190000: uvm_test_top.env.agt.drv [DRV] classifying saturating1 image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 2750245000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=0  logits=[  127  -45   17  -16  -80  -15   28  -23   18    6 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 2750250000: uvm_test_top.env.agt.drv [DRV] classifying saturating2 image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 4125365000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=7  logits=[  -21    1   41   50  -36  -14 -128   86  -16   -8 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 4125370000: uvm_test_top.env.agt.drv [DRV] classifying saturating3 image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 5500445000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=7  logits=[  -13   -4   34   47  -55    9 -128   95  -31   11 ]  136709 cycles
+UVM_INFO tb/mc_coverage.sv(58) @ 5501450000: uvm_test_top.env.cov [COV] Overall functional coverage = 67.5%
+UVM_INFO tb/mc_coverage.sv(63) @ 5501450000: uvm_test_top.env.cov [COV] Reset functional coverage = 0.0%
+UVM_INFO tb/mc_scoreboard.sv(176) @ 5501450000: uvm_test_top.env.sb [SB] 
+==== SCOREBOARD: 4 images checked, 4 pass, 0 fail ====
+     latency per image: min 136709, max 136709, avg 136709 cycles
+UVM_INFO tb/mc_tests.sv(56) @ 5501450000: uvm_test_top [TEST] 
+*** TEST PASSED ***
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_report_server.svh(1009) @ 5501450000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   18
+UVM_WARNING :    2
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     2
+[DATA]     1
+[DRV]     4
+[MODEL]     1
+[NO_DPI_TSTNAME]     1
+[NO_DPI_USED]     1
+[NO_VISIT_CHECK]     1
+[RNTST]     1
+[SB]     5
+[TEST]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+- /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh:297: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.054 2026-11-01
+- Verilator: $finish at 6ms; walltime 4.905 s; speed 1.122 ms/s
+- Verilator: cpu 4.848 s on 1 threads; allocated 48 MB

@@ -1,0 +1,74 @@
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_root.svh(457) @ 0: reporter [UVM/RELNOTES] 
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  This implementation of the UVM Library deviates from the 1800.2-2020
+  standard.  See the DEVIATIONS.md file contained in the release
+  for more details.
+
+----------------------------------------------------------------
+Accellera:1800.2:UVM:2020.3.2
+
+All copyright owners for this kit are listed in NOTICE.txt
+All Rights Reserved Worldwide
+----------------------------------------------------------------
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(207) @ 0: reporter [NO_DPI_USED] We are thinking of removing support for UVM_NO_DPI.  Please try this test without it and evaluate the impact
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(210) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test mc_corner_test...
+UVM_INFO tb/mc_dataset.sv(53) @ 0: reporter [DATA] loaded 20 MNIST images, labels and reference logits from mem/
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(345) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(314) @ 0: reporter [NO_VISIT_CHECK] Because UVM_REGEX_NO_DPI is defined, no uvm component name constraints will be checked
+UVM_INFO tb/mc_scoreboard.sv(64) @ 0: uvm_test_top.env.sb [MODEL] reference model reproduces ref_logits.mem for all 20 images
+UVM_INFO tb/mc_driver.sv(30) @ 60000: uvm_test_top.env.agt.drv [DRV] classifying all_black image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 1375125000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=5  logits=[   -9   -8   -7   -7   -9   -6   -9   -7   -9   -8 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 1375130000: uvm_test_top.env.agt.drv [DRV] classifying all_white image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 2750275000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=2  logits=[   -8   -8   -2   -3  -17   -2   -7  -11   -3  -13 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 2750280000: uvm_test_top.env.agt.drv [DRV] classifying all_zero image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 4125425000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=2  logits=[   -8   -8   -5   -6  -13   -5   -8   -9   -6  -10 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 4125430000: uvm_test_top.env.agt.drv [DRV] classifying checkerboard image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 5500575000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=3  logits=[  -11  -17    3    7  -25    4  -12  -14    2  -17 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 5500580000: uvm_test_top.env.agt.drv [DRV] classifying h_stripes image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 6875695000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=5  logits=[  -15  -20   13   19  -34   20  -22  -11   11  -17 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 6875700000: uvm_test_top.env.agt.drv [DRV] classifying v_stripes image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 8250835000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=8  logits=[   -7  -14   -1   -1  -17    3   -9  -10    7  -13 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 8250840000: uvm_test_top.env.agt.drv [DRV] classifying single_pixel image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 9625945000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=3  logits=[  -25   -6   -6   -1  -11   -7   -8  -12   -6   -3 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 9625950000: uvm_test_top.env.agt.drv [DRV] classifying border image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 11000985000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=3  logits=[  -21  -18   -1    4  -16   -1  -15    0   -2  -14 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 11000990000: uvm_test_top.env.agt.drv [DRV] classifying inverted_mnist0 image
+UVM_INFO tb/mc_scoreboard.sv(137) @ 12376135000: uvm_test_top.env.sb [SB] synthetic image PASS  pred=8  logits=[   -5  -27   16   -7  -42   -1   -4   13   22    1 ]  136709 cycles
+UVM_INFO tb/mc_coverage.sv(58) @ 12377140000: uvm_test_top.env.cov [COV] Overall functional coverage = 22.5%
+UVM_INFO tb/mc_coverage.sv(63) @ 12377140000: uvm_test_top.env.cov [COV] Reset functional coverage = 0.0%
+UVM_INFO tb/mc_scoreboard.sv(176) @ 12377140000: uvm_test_top.env.sb [SB] 
+==== SCOREBOARD: 9 images checked, 9 pass, 0 fail ====
+     latency per image: min 136709, max 136709, avg 136709 cycles
+UVM_INFO tb/mc_tests.sv(56) @ 12377140000: uvm_test_top [TEST] 
+*** TEST PASSED ***
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_report_server.svh(1009) @ 12377140000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   28
+UVM_WARNING :    2
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     2
+[DATA]     1
+[DRV]     9
+[MODEL]     1
+[NO_DPI_TSTNAME]     1
+[NO_DPI_USED]     1
+[NO_VISIT_CHECK]     1
+[RNTST]     1
+[SB]    10
+[TEST]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+- /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh:297: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.054 2026-11-01
+- Verilator: $finish at 12ms; walltime 10.642 s; speed 1.163 ms/s
+- Verilator: cpu 10.551 s on 1 threads; allocated 48 MB

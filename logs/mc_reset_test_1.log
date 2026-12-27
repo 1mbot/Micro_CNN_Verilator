@@ -1,0 +1,118 @@
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_root.svh(457) @ 0: reporter [UVM/RELNOTES] 
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  This implementation of the UVM Library deviates from the 1800.2-2020
+  standard.  See the DEVIATIONS.md file contained in the release
+  for more details.
+
+----------------------------------------------------------------
+Accellera:1800.2:UVM:2020.3.2
+
+All copyright owners for this kit are listed in NOTICE.txt
+All Rights Reserved Worldwide
+----------------------------------------------------------------
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(207) @ 0: reporter [NO_DPI_USED] We are thinking of removing support for UVM_NO_DPI.  Please try this test without it and evaluate the impact
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh(210) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test mc_reset_test...
+UVM_INFO tb/mc_dataset.sv(53) @ 0: reporter [DATA] loaded 20 MNIST images, labels and reference logits from mem/
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(345) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_WARNING /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_traversal.svh(314) @ 0: reporter [NO_VISIT_CHECK] Because UVM_REGEX_NO_DPI is defined, no uvm component name constraints will be checked
+UVM_INFO tb/mc_scoreboard.sv(64) @ 0: uvm_test_top.env.sb [MODEL] reference model reproduces ref_logits.mem for all 20 images
+UVM_INFO tb/mc_driver.sv(30) @ 60000: uvm_test_top.env.agt.drv [DRV] classifying abort image #0 (reset in state 1, layer 0)
+UVM_INFO tb/mc_driver.sv(99) @ 7990000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 1, layer 0, 0 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 7990000: uvm_test_top.env.sb [SB] MNIST #0 aborted by reset in state 1, layer 0, 0 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 8030000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #1
+UVM_INFO tb/mc_scoreboard.sv(132) @ 1383175000: uvm_test_top.env.sb [SB] MNIST #1: pred=2 label=2       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 1383175000: uvm_test_top.env.sb [SB] MNIST #1 PASS  pred=2  logits=[   20   31   80   12  -61  -44   11  -47    3  -81 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 1383180000: uvm_test_top.env.agt.drv [DRV] classifying abort image #1 (reset in state 2, layer 0)
+UVM_INFO tb/mc_driver.sv(99) @ 1391600000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 2, layer 0, 36 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 1391600000: uvm_test_top.env.sb [SB] MNIST #1 aborted by reset in state 2, layer 0, 36 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 1391640000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #2
+UVM_INFO tb/mc_scoreboard.sv(132) @ 2766785000: uvm_test_top.env.sb [SB] MNIST #2: pred=1 label=1       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 2766785000: uvm_test_top.env.sb [SB] MNIST #2 PASS  pred=1  logits=[  -22   49   -3  -20    1  -32   -6    5   -9  -26 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 2766790000: uvm_test_top.env.agt.drv [DRV] classifying abort image #2 (reset in state 3, layer 0)
+UVM_INFO tb/mc_driver.sv(99) @ 2775500000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 3, layer 0, 72 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 2775500000: uvm_test_top.env.sb [SB] MNIST #2 aborted by reset in state 3, layer 0, 72 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 2775540000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #3
+UVM_INFO tb/mc_scoreboard.sv(132) @ 4150685000: uvm_test_top.env.sb [SB] MNIST #3: pred=0 label=0       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 4150685000: uvm_test_top.env.sb [SB] MNIST #3 PASS  pred=0  logits=[   72  -23   11  -28  -34   -1   22  -12  -19   -5 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 4150690000: uvm_test_top.env.agt.drv [DRV] classifying abort image #3 (reset in state 4, layer 0)
+UVM_INFO tb/mc_driver.sv(99) @ 4159480000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 4, layer 0, 73 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 4159480000: uvm_test_top.env.sb [SB] MNIST #3 aborted by reset in state 4, layer 0, 73 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 4159520000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #4
+UVM_INFO tb/mc_scoreboard.sv(132) @ 5534495000: uvm_test_top.env.sb [SB] MNIST #4: pred=4 label=4       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 5534495000: uvm_test_top.env.sb [SB] MNIST #4 PASS  pred=4  logits=[  -15  -19  -29  -10   67  -31  -13   10  -19   22 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 5534500000: uvm_test_top.env.agt.drv [DRV] classifying abort image #4 (reset in state 5, layer 0)
+UVM_INFO tb/mc_driver.sv(99) @ 5543420000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 5, layer 0, 89 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 5543420000: uvm_test_top.env.sb [SB] MNIST #4 aborted by reset in state 5, layer 0, 89 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 5543460000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #5
+UVM_INFO tb/mc_scoreboard.sv(132) @ 6918575000: uvm_test_top.env.sb [SB] MNIST #5: pred=1 label=1       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 6918575000: uvm_test_top.env.sb [SB] MNIST #5 PASS  pred=1  logits=[  -19   59  -10  -21   11  -44  -16   15   -6  -21 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 6918580000: uvm_test_top.env.agt.drv [DRV] classifying abort image #5 (reset in state 6, layer 0)
+UVM_INFO tb/mc_driver.sv(99) @ 7281430000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 6, layer 0, 35490 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 7281430000: uvm_test_top.env.sb [SB] MNIST #5 aborted by reset in state 6, layer 0, 35490 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 7281470000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #6
+UVM_INFO tb/mc_scoreboard.sv(132) @ 8656615000: uvm_test_top.env.sb [SB] MNIST #6: pred=4 label=4       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 8656615000: uvm_test_top.env.sb [SB] MNIST #6 PASS  pred=4  logits=[  -72    8  -26  -29   59    4  -38    6   14   14 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 8656620000: uvm_test_top.env.agt.drv [DRV] classifying abort image #6 (reset in state 1, layer 1)
+UVM_INFO tb/mc_driver.sv(99) @ 9073660000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 1, layer 1, 40898 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 9073660000: uvm_test_top.env.sb [SB] MNIST #6 aborted by reset in state 1, layer 1, 40898 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 9073700000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #7
+UVM_INFO tb/mc_scoreboard.sv(132) @ 10448795000: uvm_test_top.env.sb [SB] MNIST #7: pred=9 label=9       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 10448795000: uvm_test_top.env.sb [SB] MNIST #7 PASS  pred=9  logits=[  -53   -8   -6    2   31    6  -57  -15   -2   60 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 10448800000: uvm_test_top.env.agt.drv [DRV] classifying abort image #7 (reset in state 6, layer 1)
+UVM_INFO tb/mc_driver.sv(99) @ 11699080000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 6, layer 1, 124226 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 11699080000: uvm_test_top.env.sb [SB] MNIST #7 aborted by reset in state 6, layer 1, 124226 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 11699120000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #8
+UVM_INFO tb/mc_scoreboard.sv(132) @ 13074115000: uvm_test_top.env.sb [SB] MNIST #8: pred=5 label=5       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 13074115000: uvm_test_top.env.sb [SB] MNIST #8 PASS  pred=5  logits=[  -19  -71  -26  -10  -61   95   39  -15   19   10 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 13074120000: uvm_test_top.env.agt.drv [DRV] classifying abort image #8 (reset in state 4, layer 2)
+UVM_INFO tb/mc_driver.sv(99) @ 14372370000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 4, layer 2, 129027 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 14372370000: uvm_test_top.env.sb [SB] MNIST #8 aborted by reset in state 4, layer 2, 129027 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 14372410000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #9
+UVM_INFO tb/mc_scoreboard.sv(132) @ 15747525000: uvm_test_top.env.sb [SB] MNIST #9: pred=9 label=9       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 15747525000: uvm_test_top.env.sb [SB] MNIST #9 PASS  pred=9  logits=[  -19  -34   -8    6   11   -2  -58   36   21   66 ]  136709 cycles
+UVM_INFO tb/mc_driver.sv(30) @ 15747530000: uvm_test_top.env.agt.drv [DRV] classifying abort image #9 (reset in state 7, layer 2)
+UVM_INFO tb/mc_driver.sv(99) @ 17122570000: uvm_test_top.env.agt.drv [DRV] asserting reset in state 7, layer 2, 136698 cycles after start
+UVM_INFO tb/mc_scoreboard.sv(92) @ 17122570000: uvm_test_top.env.sb [SB] MNIST #9 aborted by reset in state 7, layer 2, 136698 cycles after start - not checked
+UVM_INFO tb/mc_driver.sv(30) @ 17122610000: uvm_test_top.env.agt.drv [DRV] classifying after_reset image #10
+UVM_INFO tb/mc_scoreboard.sv(132) @ 18497585000: uvm_test_top.env.sb [SB] MNIST #10: pred=0 label=0       (correct)
+UVM_INFO tb/mc_scoreboard.sv(137) @ 18497585000: uvm_test_top.env.sb [SB] MNIST #10 PASS  pred=0  logits=[  102  -45    4  -34  -94    2   31  -11    9   12 ]  136709 cycles
+UVM_INFO tb/mc_coverage.sv(58) @ 18498590000: uvm_test_top.env.cov [COV] Overall functional coverage = 27.5%
+UVM_INFO tb/mc_coverage.sv(63) @ 18498590000: uvm_test_top.env.cov [COV] Reset functional coverage = 100.0%
+UVM_INFO tb/mc_scoreboard.sv(176) @ 18498590000: uvm_test_top.env.sb [SB] 
+==== SCOREBOARD: 10 images checked, 10 pass, 0 fail ====
+     MNIST accuracy vs labels: 10/10   (logit mismatches vs ref_logits.mem: 0)
+     latency per image: min 136709, max 136709, avg 136709 cycles
+     inferences aborted by reset (not checked): 10
+UVM_INFO tb/mc_tests.sv(56) @ 18498590000: uvm_test_top [TEST] 
+*** TEST PASSED ***
+UVM_INFO /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_report_server.svh(1009) @ 18498590000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   70
+UVM_WARNING :    2
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     2
+[DATA]     1
+[DRV]    30
+[MODEL]     1
+[NO_DPI_TSTNAME]     1
+[NO_DPI_USED]     1
+[NO_VISIT_CHECK]     1
+[RNTST]     1
+[SB]    31
+[TEST]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+- /home/ameya-joshi/tools/uvm-2020.3.2/1800.2-2020.3.2/src/base/uvm_test_runner.svh:297: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.054 2026-11-01
+- Verilator: $finish at 18ms; walltime 15.632 s; speed 1.183 ms/s
+- Verilator: cpu 15.444 s on 1 threads; allocated 48 MB
